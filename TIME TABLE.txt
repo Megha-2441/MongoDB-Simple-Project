@@ -1,0 +1,28 @@
+TIME TABLE
+-------------------------------------------
+
+TUESDAY  -  P&S                 - 9:20  TO 11:00  - C407
+            FLEXI CORE          - 11:10 TO 12:50  - L615
+            EMEBEDDED SYSTEMS   - 1:50  TO 2:40   - M125
+            CLOUD INFRASTRUCTRE - 2:50  TO 3:40   - C009
+ 
+WEDNESDAY - TOC        - 9:20  TO 11:00 - C410
+            CN         - 11:10 TO 12:50 - C218
+            FULL STACK - 1:50  TO 3:40  - M304
+
+THURSDAY  - EMEBEDDED SYSTEMS   -  7:10  TO 8:50   - R206
+            FULL STACK          -  9:20  TO 11:00  - M217
+            P&S                 -  11:10 TO 12:50  - C521A
+            TOC                 -  1:50  TO 3:40   - C410
+            CLOUD INFRASTRUCTRE -  3:50  TO 5:3    - C007
+
+FRIDAY    - FLEXI CORE          -  9:20  TO 11:00  - M305
+            CLOUD INFRASTRUCTRE -  11:10 TO 12:50  - C307
+            CN                  -  2:50  TO 3:40   - C221B1
+
+SATURDAY  - EMEBEDDED SYSTEMS   -   7:10  TO 8:50  - M125
+            CN                  -   9:20  TO 11:00 - C122
+            CLOUD INFRASTRUCTRE -   11:10 TO 12:50 - C017
+            FULL STACK          -   2:50  TO 3:40  - M304
+            SPORTS              -   3:50  TO 5:30  - C311
+
